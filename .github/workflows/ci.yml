@@ -71,4 +71,4 @@ jobs:
           files: coverage.clover
           token: ${{ secrets.CODECOV_TOKEN }}
           verbose: true
-        if: matrix.php-version == '8.3'
+        if: matrix.php-version == '8.3' && github.repository == 'ankitpokhrel/tus-php'
