@@ -1,12 +1,16 @@
 {
-  "name": "ankitpokhrel/tus-php",
-  "description": "A pure PHP server and client for the tus resumable upload protocol v1.0.0",
+  "name": "a-yasui/tus-php",
+  "description": "A pure PHP server and client for the tus resumable upload protocol v1.0.0, via ankitpokhrel/tus-php",
   "type": "library",
   "license": "MIT",
   "authors": [
     {
       "name": "Ankit Pokhrel",
       "email": "oss@ankit.pl"
+    },
+    {
+      "name": "a.yasui",
+      "email": "a.yasui@gmail.com"
     }
   ],
   "require": {
