@@ -1,5 +1,12 @@
 <h1 align="center">TusPHP</h1>
 
+> [!IMPORTANT]
+> **This is a temporary fork of [ankitpokhrel/tus-php](https://github.com/ankitpokhrel/tus-php).**
+>
+> Upstream has not had a release since v2.4.0 (February 2024), so this fork widens the dependency constraints to allow Predis 3 and Symfony 8, and adds PHP 8.6 support, so that downstream projects can pick up security updates.
+>
+> Once upstream publishes a new release, this repository will be archived. Please switch back to the original package at that point.
+
 <p align="center">
     <a href="https://packagist.org/packages/ankitpokhrel/tus-php">
         <img alt="PHP Version" src="https://img.shields.io/badge/php-8.1%2B-brightgreen.svg?style=flat-square" />
