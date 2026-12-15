@@ -12,6 +12,9 @@ use Symfony\Component\Console\Application;
 
 $app = new Application();
 
-$app->add(new ExpirationCommand());
+// symfony/console 8 removed Application::add() in favour of addCommand() (added in 7.4).
+method_exists($app, 'addCommand')
+    ? $app->addCommand(new ExpirationCommand())
+    : $app->add(new ExpirationCommand());
 
 $app->run();
